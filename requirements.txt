@@ -1,0 +1,10 @@
+# Hand Rehab Coach - Python dependencies
+#
+# IMPORTANT: MediaPipe currently ships wheels for Python 3.9-3.11 only.
+# Use Python 3.11 (see README for the recommended conda setup). SQLite,
+# threading and subprocess are part of the Python standard library and need
+# no installation.
+
+mediapipe>=0.10.9,<0.11      # Pose + Hands landmark detection
+opencv-python>=4.8,<5.0      # webcam capture and on-screen drawing
+numpy>=1.24,<2.0             # geometry math (pinned <2 for MediaPipe compatibility)
